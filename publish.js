@@ -47,7 +47,7 @@ var urls=[
 	'wpzvohzv.cc',
 ];   
            
-var JumpPage="https://ndzhugzw.cc";
+var JumpPage="https://zbgrdyryd.cc";
 
 var newestUrls = [];
 
