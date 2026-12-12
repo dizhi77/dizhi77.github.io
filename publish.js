@@ -47,7 +47,7 @@ var urls=[
 	'nmnoduci.cc',
 ];   
            
-var JumpPage="https://vodduvmdf.cc";
+var JumpPage="https://shzyhurkw.cc";
 
 var newestUrls = [];
 
