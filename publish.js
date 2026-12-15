@@ -41,13 +41,13 @@ var emails = [
 
 
 var urls=[
+	'gapvmoudz.cc',
 	'vxzifwdec.cc',
 	'raibkvkn.cc',
 	'jfnfcnxoz.cc',
-	'nmnoduci.cc',
 ];   
            
-var JumpPage="https://shzyhurkw.cc";
+var JumpPage="https://mbjblgdpm.cc";
 
 var newestUrls = [];
 
