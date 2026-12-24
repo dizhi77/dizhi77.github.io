@@ -41,10 +41,10 @@ var emails = [
 
 
 var urls=[
+	'ldkmahdr.cc',
 	'grbfgvepeuo.cc',
 	'gapvmoudz.cc',
 	'vxzifwdec.cc',
-	'raibkvkn.cc',
 ];   
            
 var JumpPage="https://mbjblgdpm.cc";
