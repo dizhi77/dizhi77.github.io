@@ -47,7 +47,7 @@ var urls=[
 	'gapvmoudz.cc',
 ];   
            
-var JumpPage="https://elmwpmij.cc";
+var JumpPage="https://stseglsfp.cc";
 
 var newestUrls = [];
 
