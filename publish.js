@@ -41,10 +41,10 @@ var emails = [
 
 
 var urls=[
+	'podpjodvcm.cc',
 	'nbcfsauvt.cc',
 	'bjoesicwt.cc',
 	'ldkmahdr.cc',
-	'gapvmoudz.cc',
 ];   
            
 var JumpPage="https://stseglsfp.cc";
